@@ -9,7 +9,7 @@ $RuntimeDir = Split-Path -Parent $RuntimeLog
 New-Item -ItemType Directory -Path $RuntimeDir -Force | Out-Null
 
 while ($true) {
-    & $Uv run --python 3.12 python -m trade_alert
+    & $Uv run --python 3.14 python -m trade_alert
     $ExitCode = $LASTEXITCODE
 
     if ($ExitCode -eq 0) {
